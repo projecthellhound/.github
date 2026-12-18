@@ -102,8 +102,6 @@ and don't open a public issue.
 - We acknowledge reports within 7 days and follow a 90-day coordinated disclosure timeline.
 - Good-faith research is welcome and we credit reporters on request. There is no monetary bounty.
 
-Full policy: [SECURITY.md](https://github.com/projecthellhound/bounty-hunter/blob/main/SECURITY.md)
-
 ## Contact
 
 📧 projectxhellhound@gmail.com
