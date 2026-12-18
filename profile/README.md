@@ -104,7 +104,7 @@ Researcher, student, or just curious? You're welcome here.
 
 ### How to join
 
-1. **Join our Discord:** [discord.gg]([https://discord.gg/YOUR-INVITE](https://discord.gg/yQQx8u3Rg))
+1. **Join our Discord:** [discord.gg](https://discord.gg/yQQx8u3Rg)
 2. **Message Dexter** directly. He usually replies within an hour, which is faster than email.
 3. Tell him what you want to build, and you'll get added to the org so you can create your repo.
 
