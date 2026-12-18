@@ -99,7 +99,7 @@ For general questions, collaboration, or joining the community, write to the add
 Found a security issue in one of our projects? Email the same address **privately** and don't
 open a public issue. We acknowledge reports within 7 days, follow a 90-day coordinated
 disclosure timeline, and credit reporters on request (no monetary bounty).
-Full policy: [SECURITY.md](https://github.com/projecthellhound/.github/blob/main/SECURITY.md)
+Full policy: [SECURITY.md](https://github.com/projecthellhound/.github/blob/main/profile/SECURITY.md)
 
 <div align="center">
   <sub>"In the shadows of complexity, the Hellhound hunts."</sub>
