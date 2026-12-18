@@ -91,20 +91,15 @@ Security tools in this organization are built strictly for authorized assessment
 - 👀 **Watch** for new releases
 - 🛠️ **Contribute** by opening an issue or pull request. For bigger changes, open an issue first so we can talk it through.
 
-## Security & vulnerability reporting
-
-Found a security issue in one of our tools or projects? Please report it **privately**
-and don't open a public issue.
+## Contact & security reports
 
 📧 **projectxhellhound@gmail.com**
 
-- Include what you found, how to reproduce it, and the impact.
-- We acknowledge reports within 7 days and follow a 90-day coordinated disclosure timeline.
-- Good-faith research is welcome and we credit reporters on request. There is no monetary bounty.
-
-## Contact
-
-📧 projectxhellhound@gmail.com
+For general questions, collaboration, or joining the community, write to the address above.
+Found a security issue in one of our projects? Email the same address **privately** and don't
+open a public issue. We acknowledge reports within 7 days, follow a 90-day coordinated
+disclosure timeline, and credit reporters on request (no monetary bounty).
+Full policy: [SECURITY.md](https://github.com/projecthellhound/.github/blob/main/SECURITY.md)
 
 <div align="center">
   <sub>"In the shadows of complexity, the Hellhound hunts."</sub>
