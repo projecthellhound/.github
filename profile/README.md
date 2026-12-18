@@ -91,6 +91,25 @@ Security tools in this organization are built strictly for authorized assessment
 - 👀 **Watch** for new releases
 - 🛠️ **Contribute** by opening an issue or pull request. For bigger changes, open an issue first so we can talk it through.
 
+## Join the lab
+
+Project-Hellhound is an open community, and you don't need to be an expert to be part of it.
+Researcher, student, or just curious? You're welcome here.
+
+- 🎓 **Working on a final year or personal project?** Build it under the org. Create a repo here
+  and be part of the bigger community instead of working alone.
+- 🛠️ **Want to build your own tools or help on other people's projects?** Both are encouraged.
+- 🚪 **No interview, no application, no deadlines.** Join, build at your own pace, and ask for
+  help when you need it.
+
+### How to join
+
+1. **Join our Discord:** [discord.gg/YOUR-INVITE](https://discord.gg/YOUR-INVITE)
+2. **Message Dexter** directly. He usually replies within an hour, which is faster than email.
+3. Tell him what you want to build, and you'll get added to the org so you can create your repo.
+
+Prefer email? Use the address in the Contact section below, but Discord is the quickest way in.
+
 ## Contact & security reports
 
 📧 **projectxhellhound@gmail.com**
